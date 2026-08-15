@@ -1,13 +1,13 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://irishhistorytales.com/</loc>
-    <lastmod>2026-07-20</lastmod>
+    <lastmod>2026-08-15</lastmod>
     <priority>1.00</priority>
   </url>
   <url>
     <loc>https://irishhistorytales.com/blog.html</loc>
-    <lastmod>2026-07-20</lastmod>
+    <lastmod>2026-08-15</lastmod>
     <priority>0.90</priority>
   </url>
   <url>
@@ -16,18 +16,38 @@
     <priority>0.75</priority>
   </url>
   <url>
+    <loc>https://irishhistorytales.com/episodes/episode-20-battle-cashel-pass-strongbow.html</loc>
+    <lastmod>2026-08-15</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://irishhistorytales.com/episodes/episode-19-gaelic-siege-limerick-1176.html</loc>
+    <lastmod>2026-08-15</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://irishhistorytales.com/episodes/episode-18-treaty-of-windsor-1175.html</loc>
+    <lastmod>2026-08-15</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://irishhistorytales.com/episodes/episode-17-battle-of-limerick-1175.html</loc>
+    <lastmod>2026-08-15</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://irishhistorytales.com/episodes/episode-16-great-gaelic-army-1174.html</loc>
-    <lastmod>2026-07-15</lastmod>
+    <lastmod>2026-08-15</lastmod>
     <priority>0.80</priority>
   </url>
   <url>
     <loc>https://irishhistorytales.com/episodes/episode-15-waterford-rebellion-1174.html</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-08-15</lastmod>
     <priority>0.80</priority>
   </url>
   <url>
     <loc>https://irishhistorytales.com/episodes/episode-14-battle-of-thurles-1174.html</loc>
-    <lastmod>2026-07-01</lastmod>
+    <lastmod>2026-08-15</lastmod>
     <priority>0.80</priority>
   </url>
   <url>
