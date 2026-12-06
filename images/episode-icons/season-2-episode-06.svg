@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="name">
+<title id="name">Episode 2.6</title>
+<rect width="640" height="360" fill="#f6f2e9"/>
+<rect x="17" y="17" width="606" height="326" rx="3" fill="none" stroke="#795b28" stroke-width="2"/>
+<text x="320" y="100" fill="#795b28" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="4">SEASON TWO</text>
+<text x="320" y="230" fill="#173e31" text-anchor="middle" font-family="Georgia,serif" font-size="123">2.6</text>
+<path d="M296 262h48" stroke="#795b28" stroke-width="2"/>
+<text x="320" y="303" fill="#795b28" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2.3">IRISH HISTORY TALES</text>
+</svg>

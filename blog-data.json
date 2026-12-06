@@ -1,9 +1,281 @@
 {
-  "lastUpdated": "2026-08-15",
+  "lastUpdated": "2026-12-04",
   "spotifyShowUrl": "https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O",
   "appleShowUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057",
   "youtubeChannelUrl": "https://www.youtube.com/@IrishHistoryTales",
   "posts": [
+    {
+      "id": "season-2-episode-13",
+      "type": "episode",
+      "dateISO": "2026-12-01",
+      "date": "1 December 2026",
+      "label": "Episode 2.13",
+      "title": "The Year 1181 - Gaelic Wars in Ulster & the Uneasy Peace in Munster",
+      "description": "The alliance between northern Gaelic rulers fractures as Norman lords consolidate their territory around Cork. Explore the concessions and rivalries underlying the uneasy peace in Munster.",
+      "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057?i=1000805011791",
+      "appleId": "1000805011791",
+      "pageUrl": "episodes/season-2-episode-13.html",
+      "imageUrl": "images/episode-icons/season-2-episode-13.svg",
+      "collection": "season2",
+      "content": "<p>The alliance between northern Gaelic rulers fractures as Norman lords consolidate their territory around Cork. Explore the concessions and rivalries underlying the uneasy peace in Munster.</p>",
+      "spotifyUrl": "https://open.spotify.com/episode/09dosITfHOcLAU1DoGKUu3",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/09dosITfHOcLAU1DoGKUu3"
+    },
+    {
+      "id": "brian-boru-part-2",
+      "type": "episode",
+      "dateISO": "2026-11-27",
+      "date": "27 November 2026",
+      "label": "Brian Boru · Part 2",
+      "title": "Brian Boru - The Road to High Kingship",
+      "description": "Brian’s rivalry with Máel Sechnaill, his growing influence over Dublin and his submission agreements reshape Irish kingship. Follow his ascent to the height of power in 1011.",
+      "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057?i=1000804336343",
+      "appleId": "1000804336343",
+      "pageUrl": "episodes/brian-boru-part-2.html",
+      "imageUrl": "images/episode-icons/brian-boru-part-2.svg",
+      "collection": "landmarks",
+      "content": "<p>Brian’s rivalry with Máel Sechnaill, his growing influence over Dublin and his submission agreements reshape Irish kingship. Follow his ascent to the height of power in 1011.</p>",
+      "spotifyUrl": "https://open.spotify.com/episode/3myKxf4f9dELpsvTqwhKC8",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/3myKxf4f9dELpsvTqwhKC8"
+    },
+    {
+      "id": "season-2-episode-12",
+      "type": "episode",
+      "dateISO": "2026-11-25",
+      "date": "25 November 2026",
+      "label": "Episode 2.12",
+      "title": "Bloodshed in Connacht: The Battles of 1180–1181",
+      "description": "The Battle of the Conors and a subsequent conflict over Carbury reveal competing ambitions within Connacht and the strains on Rory O’Connor’s authority.",
+      "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057?i=1000803938111",
+      "appleId": "1000803938111",
+      "pageUrl": "episodes/season-2-episode-12.html",
+      "imageUrl": "images/episode-icons/season-2-episode-12.svg",
+      "collection": "season2",
+      "content": "<p>The Battle of the Conors and a subsequent conflict over Carbury reveal competing ambitions within Connacht and the strains on Rory O’Connor’s authority.</p>",
+      "spotifyUrl": "https://open.spotify.com/episode/3nYfBvRiAsxWRK3TCcYeC7",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/3nYfBvRiAsxWRK3TCcYeC7"
+    },
+    {
+      "id": "season-2-episode-11",
+      "type": "episode",
+      "dateISO": "2026-11-18",
+      "date": "18 November 2026",
+      "label": "Episode 2.11",
+      "title": "Two Weddings and a Funeral - The political marriages of Hugh De Lacy and John De Courcy 1180",
+      "description": "Political marriages connect Hugh de Lacy and John de Courcy to powerful dynasties, while the death of Laurence O’Toole marks the end of an influential ecclesiastical career.",
+      "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057?i=1000802654694",
+      "appleId": "1000802654694",
+      "pageUrl": "episodes/season-2-episode-11.html",
+      "imageUrl": "images/episode-icons/season-2-episode-11.svg",
+      "collection": "season2",
+      "content": "<p>Political marriages connect Hugh de Lacy and John de Courcy to powerful dynasties, while the death of Laurence O’Toole marks the end of an influential ecclesiastical career.</p>",
+      "spotifyUrl": "https://open.spotify.com/episode/79S6zFadBfVU35AYvBu230",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/79S6zFadBfVU35AYvBu230"
+    },
+    {
+      "id": "brian-boru-part-1",
+      "type": "episode",
+      "dateISO": "2026-11-13",
+      "date": "13 November 2026",
+      "label": "Brian Boru · Part 1",
+      "title": "Brian Boru: The Rise of the Dál Cais",
+      "description": "Follow the rise of Brian’s family in Munster, the achievements of his brother Mathgamain and the struggle that brought Brian to the kingship of Munster.",
+      "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057?i=1000801688375",
+      "appleId": "1000801688375",
+      "pageUrl": "episodes/brian-boru-part-1.html",
+      "imageUrl": "images/episode-icons/brian-boru-part-1.svg",
+      "collection": "landmarks",
+      "content": "<p>Follow the rise of Brian’s family in Munster, the achievements of his brother Mathgamain and the struggle that brought Brian to the kingship of Munster.</p>",
+      "spotifyUrl": "https://open.spotify.com/episode/0XMcfemO46E30LYEnPg7XT",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/0XMcfemO46E30LYEnPg7XT"
+    },
+    {
+      "id": "season-2-episode-10",
+      "type": "episode",
+      "dateISO": "2026-11-11",
+      "date": "11 November 2026",
+      "label": "Episode 2.10",
+      "title": "The Gaelic Strike Back: 1178 – De Courcy’s Double Defeat",
+      "description": "Two Gaelic victories in 1178 expose the limits of de Courcy’s power in Ulster. Explore the resistance that challenged his lordship without dislodging it.",
+      "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057?i=1000801167114",
+      "appleId": "1000801167114",
+      "pageUrl": "episodes/season-2-episode-10.html",
+      "imageUrl": "images/episode-icons/season-2-episode-10.svg",
+      "collection": "season2",
+      "content": "<p>Two Gaelic victories in 1178 expose the limits of de Courcy’s power in Ulster. Explore the resistance that challenged his lordship without dislodging it.</p>",
+      "spotifyUrl": "https://open.spotify.com/episode/6ZOzi2YBBU17sWCIkCT64t",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/6ZOzi2YBBU17sWCIkCT64t"
+    },
+    {
+      "id": "season-2-episode-09",
+      "type": "episode",
+      "dateISO": "2026-11-04",
+      "date": "4 November 2026",
+      "label": "Episode 2.9",
+      "title": "The Last High King - The Early Life of Rory O’Connor & the Norman Raid on Clonmacnoise of 1178",
+      "description": "Rory O’Connor’s rise to power is followed by challenges within his own family. Hugh de Lacy’s attack on Clonmacnoise also raises questions about the surviving medieval chronicles.",
+      "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057?i=1000799768802",
+      "appleId": "1000799768802",
+      "pageUrl": "episodes/season-2-episode-09.html",
+      "imageUrl": "images/episode-icons/season-2-episode-09.svg",
+      "collection": "season2",
+      "content": "<p>Rory O’Connor’s rise to power is followed by challenges within his own family. Hugh de Lacy’s attack on Clonmacnoise also raises questions about the surviving medieval chronicles.</p>",
+      "spotifyUrl": "https://open.spotify.com/episode/3Io45SP5WFcnR8Z66Um4RA",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/3Io45SP5WFcnR8Z66Um4RA"
+    },
+    {
+      "id": "season-2-episode-08",
+      "type": "episode",
+      "dateISO": "2026-10-21",
+      "date": "21 October 2026",
+      "label": "Episode 2.8",
+      "title": "The Norman Invasion of Munster (1177AD)",
+      "description": "Robert FitzStephen and Milo de Cogan pursue their royal grants around Cork. The episode compares conflicting accounts of the city’s capture and examines the rival ambitions of Gaelic and Norman rulers.",
+      "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057?i=1000797398073",
+      "appleId": "1000797398073",
+      "pageUrl": "episodes/season-2-episode-08.html",
+      "imageUrl": "images/episode-icons/season-2-episode-08.svg",
+      "collection": "season2",
+      "content": "<p>Robert FitzStephen and Milo de Cogan pursue their royal grants around Cork. The episode compares conflicting accounts of the city’s capture and examines the rival ambitions of Gaelic and Norman rulers.</p>",
+      "spotifyUrl": "https://open.spotify.com/episode/18S1CopKgU1Mu4MYpWtmo1",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/18S1CopKgU1Mu4MYpWtmo1"
+    },
+    {
+      "id": "season-2-episode-07",
+      "type": "episode",
+      "dateISO": "2026-10-14",
+      "date": "14 October 2026",
+      "label": "Episode 2.7",
+      "title": "The Partition of Munster and the O’Brien-MacCarthy Feud",
+      "description": "Trace the division of Munster into Thomond and Desmond, the rivalry between the O’Briens and MacCarthys, and the difficulties facing Dermot MacCarthy before the Norman advance.",
+      "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057?i=1000796264951",
+      "appleId": "1000796264951",
+      "pageUrl": "episodes/season-2-episode-07.html",
+      "imageUrl": "images/episode-icons/season-2-episode-07.svg",
+      "collection": "season2",
+      "content": "<p>Trace the division of Munster into Thomond and Desmond, the rivalry between the O’Briens and MacCarthys, and the difficulties facing Dermot MacCarthy before the Norman advance.</p>",
+      "spotifyUrl": "https://open.spotify.com/episode/5mKBAeorPvfJ1FV74VcuNh",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/5mKBAeorPvfJ1FV74VcuNh"
+    },
+    {
+      "id": "season-2-episode-06",
+      "type": "episode",
+      "dateISO": "2026-10-07",
+      "date": "7 October 2026",
+      "label": "Episode 2.6",
+      "title": "The Second Battle of Down & the Council of Oxford 1177",
+      "description": "A northern coalition challenges de Courcy while Henry II formulates a new policy for Ireland at Oxford. Royal grants set the stage for further Norman expansion into Munster.",
+      "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057?i=1000793610986",
+      "appleId": "1000793610986",
+      "pageUrl": "episodes/season-2-episode-06.html",
+      "imageUrl": "images/episode-icons/season-2-episode-06.svg",
+      "collection": "season2",
+      "content": "<p>A northern coalition challenges de Courcy while Henry II formulates a new policy for Ireland at Oxford. Royal grants set the stage for further Norman expansion into Munster.</p>",
+      "spotifyUrl": "https://open.spotify.com/episode/1javaNWTTUBW61DJ4qwzlj",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/1javaNWTTUBW61DJ4qwzlj"
+    },
+    {
+      "id": "season-2-episode-05",
+      "type": "episode",
+      "dateISO": "2026-09-30",
+      "date": "30 September 2026",
+      "label": "Episode 2.5",
+      "title": "The Norman Invasion of Connacht, 1177: Milo de Cogan’s Failed Incursion Against Rory O’Connor",
+      "description": "Milo de Cogan enters Connacht with help from a rebellious O’Connor prince. Rory’s forces deny the invaders supplies, forcing a retreat and exposing the difficulty of conquering the west.",
+      "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057?i=1000792332706",
+      "appleId": "1000792332706",
+      "pageUrl": "episodes/season-2-episode-05.html",
+      "imageUrl": "images/episode-icons/season-2-episode-05.svg",
+      "collection": "season2",
+      "content": "<p>Milo de Cogan enters Connacht with help from a rebellious O’Connor prince. Rory’s forces deny the invaders supplies, forcing a retreat and exposing the difficulty of conquering the west.</p>",
+      "spotifyUrl": "https://open.spotify.com/episode/3OjTodkE3Ti4OGqPFFC3nB",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/3OjTodkE3Ti4OGqPFFC3nB"
+    },
+    {
+      "id": "season-2-episode-04",
+      "type": "episode",
+      "dateISO": "2026-09-23",
+      "date": "23 September 2026",
+      "label": "Episode 2.4",
+      "title": "The First Battle of Down (1177): The Death of Aed O’Neill & the Capture of Downpatrick",
+      "description": "The conquest of Downpatrick brings de Courcy into conflict with the rulers of Ulaid. Discover the role of Cardinal Vivian and the encounter that established the Norman lord’s position.",
+      "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057?i=1000791238973",
+      "appleId": "1000791238973",
+      "pageUrl": "episodes/season-2-episode-04.html",
+      "imageUrl": "images/episode-icons/season-2-episode-04.svg",
+      "collection": "season2",
+      "content": "<p>The conquest of Downpatrick brings de Courcy into conflict with the rulers of Ulaid. Discover the role of Cardinal Vivian and the encounter that established the Norman lord’s position.</p>",
+      "spotifyUrl": "https://open.spotify.com/episode/5ClH6XtPuP8m7x4m1mJ8MF",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/5ClH6XtPuP8m7x4m1mJ8MF"
+    },
+    {
+      "id": "season-2-episode-03",
+      "type": "episode",
+      "dateISO": "2026-09-16",
+      "date": "16 September 2026",
+      "label": "Episode 2.3",
+      "title": "John De Courcy: The Road to Ulster & the Northern Gamble",
+      "description": "John de Courcy gathers support in Dublin amid tensions on the northern frontier. The episode examines whether his ambitions in Ulster had royal approval or represented a private venture.",
+      "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057?i=1000789985737",
+      "appleId": "1000789985737",
+      "pageUrl": "episodes/season-2-episode-03.html",
+      "imageUrl": "images/episode-icons/season-2-episode-03.svg",
+      "collection": "season2",
+      "content": "<p>John de Courcy gathers support in Dublin amid tensions on the northern frontier. The episode examines whether his ambitions in Ulster had royal approval or represented a private venture.</p>",
+      "spotifyUrl": "https://open.spotify.com/episode/1hMGshiVkkWFvDiZr132qN",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/1hMGshiVkkWFvDiZr132qN"
+    },
+    {
+      "id": "season-2-episode-02",
+      "type": "episode",
+      "dateISO": "2026-09-09",
+      "date": "9 September 2026",
+      "label": "Episode 2.2",
+      "title": "The Battle of Slane 1176 - The Fall of Raymond Le Gros & Rise of John de Courcy",
+      "description": "After Strongbow’s death, Henry II changes the royal administration. Gaelic resistance at Slane reveals the vulnerability of Norman settlements as John de Courcy enters the story.",
+      "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057?i=1000788616738",
+      "appleId": "1000788616738",
+      "pageUrl": "episodes/season-2-episode-02.html",
+      "imageUrl": "images/episode-icons/season-2-episode-02.svg",
+      "collection": "season2",
+      "content": "<p>After Strongbow’s death, Henry II changes the royal administration. Gaelic resistance at Slane reveals the vulnerability of Norman settlements as John de Courcy enters the story.</p>",
+      "spotifyUrl": "https://open.spotify.com/episode/3qliVXP96U0O2pljkBeJvA",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/3qliVXP96U0O2pljkBeJvA"
+    },
+    {
+      "id": "season-2-episode-01",
+      "type": "episode",
+      "dateISO": "2026-09-02",
+      "date": "2 September 2026",
+      "label": "Episode 2.1",
+      "title": "Ulster Before the Normans - The O’Neills, MacLoughlins & the Divided North",
+      "description": "The fall of Murtough MacLoughlin opens a struggle for Tír Eógain. Explore the competing northern dynasties and the political landscape that John de Courcy would encounter.",
+      "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057?i=1000787333415",
+      "appleId": "1000787333415",
+      "pageUrl": "episodes/season-2-episode-01.html",
+      "imageUrl": "images/episode-icons/season-2-episode-01.svg",
+      "collection": "season2",
+      "content": "<p>The fall of Murtough MacLoughlin opens a struggle for Tír Eógain. Explore the competing northern dynasties and the political landscape that John de Courcy would encounter.</p>",
+      "spotifyUrl": "https://open.spotify.com/episode/428BrlbDQUCSK8zPN1yVC8",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/428BrlbDQUCSK8zPN1yVC8"
+    },
+    {
+      "id": "season-1-recap",
+      "type": "episode",
+      "dateISO": "2026-08-19",
+      "date": "19 August 2026",
+      "label": "Season 1 recap",
+      "title": "Season One Recap & Summary - The Norman Conquest of Ireland (1166-1176)",
+      "description": "Review the first decade of the Norman invasion, from Dermot MacMurrough’s exile to Strongbow’s death, and consider why Gaelic rulers were unable to remove the Norman presence.",
+      "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057?i=1000784250641",
+      "appleId": "1000784250641",
+      "pageUrl": "episodes/season-1-recap.html",
+      "imageUrl": "images/episode-icons/season-1-recap.svg",
+      "collection": "season1",
+      "content": "<p>Review the first decade of the Norman invasion, from Dermot MacMurrough’s exile to Strongbow’s death, and consider why Gaelic rulers were unable to remove the Norman presence.</p>",
+      "spotifyUrl": "https://open.spotify.com/episode/6Cf2AliMiPijGgCmFbgYxB",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/6Cf2AliMiPijGgCmFbgYxB"
+    },
     {
       "id": "episode-20",
       "type": "episode",
@@ -17,7 +289,9 @@
       "youtubeUrl": "https://www.youtube.com/@IrishHistoryTales",
       "content": "<p>Season One reaches its conclusion in 1176 as Raymond le Gros leads the relief expedition towards Limerick and meets the forces of Donal Mór O’Brien at the Battle of Cashel Pass. The victory breaks the immediate threat to the Norman garrison, yet the campaign also exposes the limits of conquest when Limerick is abandoned rather than permanently held. The episode then turns to Richard de Clare, Strongbow, whose final illness and death in Dublin on 20 April 1176 remove the most famous Norman lord from the story. His legacy is reassessed beyond the traditional image of a battlefield conqueror: Strongbow’s lasting importance lay as much in politics, alliances and the consolidation of a permanent Norman presence as in military command.</p><p><a href=\"https://open.spotify.com/episode/2RYzWYo8ZekgdoUKO3KEIe\" target=\"_blank\" rel=\"noopener\">Listen on Spotify</a> · <a href=\"https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057\" target=\"_blank\" rel=\"noopener\">Apple Podcasts</a> · <a href=\"https://www.youtube.com/@IrishHistoryTales\" target=\"_blank\" rel=\"noopener\">YouTube</a></p>",
       "pageUrl": "episodes/episode-20-battle-cashel-pass-strongbow.html",
-      "imageUrl": "images/episode-placeholder.png"
+      "imageUrl": "images/episode-icons/episode-20-battle-cashel-pass-strongbow.svg",
+      "collection": "season1",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/2RYzWYo8ZekgdoUKO3KEIe"
     },
     {
       "id": "episode-19",
@@ -32,7 +306,9 @@
       "youtubeUrl": "https://www.youtube.com/@IrishHistoryTales",
       "content": "<p>The Treaty of Windsor promises peace, but events on the ground move in the opposite direction. Donal Mór O’Brien regains his position in Thomond and surrounds the isolated Norman garrison at Limerick, beginning a winter siege intended to starve the defenders into submission. At the same time, the Norman leadership is divided by rivalry and royal intervention. Hervey de Montmorency attacks Raymond le Gros politically, Henry II sends commissioners to Ireland, and the death of Donal Kavanagh closes another chapter in the MacMurrough dynasty. With Limerick under pressure, the army once again demands Raymond’s leadership for a relief expedition.</p><p><a href=\"https://open.spotify.com/episode/1fGkslf0Vzh8CBxJVQXLin\" target=\"_blank\" rel=\"noopener\">Listen on Spotify</a> · <a href=\"https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057\" target=\"_blank\" rel=\"noopener\">Apple Podcasts</a> · <a href=\"https://www.youtube.com/@IrishHistoryTales\" target=\"_blank\" rel=\"noopener\">YouTube</a></p>",
       "pageUrl": "episodes/episode-19-gaelic-siege-limerick-1176.html",
-      "imageUrl": "images/episode-placeholder.png"
+      "imageUrl": "images/episode-icons/episode-19-gaelic-siege-limerick-1176.svg",
+      "collection": "season1",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/1fGkslf0Vzh8CBxJVQXLin"
     },
     {
       "id": "episode-18",
@@ -47,7 +323,9 @@
       "youtubeUrl": "https://www.youtube.com/@IrishHistoryTales",
       "content": "<p>After six years of invasion, rebellion and shifting alliances, Henry II and Rory O’Connor attempt to replace warfare with diplomacy. Rory’s envoys travel to Windsor, where a treaty is negotiated that tries to define the relationship between the English king, the High King and the parts of Ireland already held by the Normans. This episode examines who negotiated the agreement, what Rory promised, what Henry recognised and why the wording has produced very different interpretations ever since. Was the treaty a practical division of authority, an acknowledgement of Henry’s overlordship, or simply a temporary compromise neither side had the power to enforce?</p><p><a href=\"https://open.spotify.com/episode/2KOQzqV2TD2g5yNYhEGXAe\" target=\"_blank\" rel=\"noopener\">Listen on Spotify</a> · <a href=\"https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057\" target=\"_blank\" rel=\"noopener\">Apple Podcasts</a> · <a href=\"https://www.youtube.com/@IrishHistoryTales\" target=\"_blank\" rel=\"noopener\">YouTube</a></p>",
       "pageUrl": "episodes/episode-18-treaty-of-windsor-1175.html",
-      "imageUrl": "images/episode-placeholder.png"
+      "imageUrl": "images/episode-icons/episode-18-treaty-of-windsor-1175.svg",
+      "collection": "season1",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/2KOQzqV2TD2g5yNYhEGXAe"
     },
     {
       "id": "episode-17",
@@ -62,7 +340,9 @@
       "youtubeUrl": "https://www.youtube.com/@IrishHistoryTales",
       "content": "<p>In 1175 the politics of the Norman conquest take an extraordinary turn. High King Rory O’Connor, once the central figure in resistance to the invaders, cooperates with Norman forces against Donal Mór O’Brien of Thomond, while Raymond le Gros leads a major expedition west and prepares to attack one of Ireland’s most formidable cities. The episode follows the march into Thomond, the dangerous crossing of the River Shannon under fire and the capture of Limerick. More than a battlefield story, it shows how quickly alliances could shift in twelfth-century Ireland, with Gaelic rulers increasingly willing to use Norman military strength against powerful Irish rivals.</p><p><a href=\"https://open.spotify.com/episode/6b131FBQiv5EE6I6onZZQN\" target=\"_blank\" rel=\"noopener\">Listen on Spotify</a> · <a href=\"https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057\" target=\"_blank\" rel=\"noopener\">Apple Podcasts</a> · <a href=\"https://www.youtube.com/@IrishHistoryTales\" target=\"_blank\" rel=\"noopener\">YouTube</a></p>",
       "pageUrl": "episodes/episode-17-battle-of-limerick-1175.html",
-      "imageUrl": "images/episode-placeholder.png"
+      "imageUrl": "images/episode-icons/episode-17-battle-of-limerick-1175.svg",
+      "collection": "season1",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/6b131FBQiv5EE6I6onZZQN"
     },
     {
       "id": "episode-16",
@@ -72,12 +352,14 @@
       "label": "Episode 16",
       "title": "The Great Gaelic Army (Host) of 1174: The Burning of Trim & the March on Dublin",
       "description": "With the Norman colony weakened by the disasters at Thurles and Waterford, Rory O’Connor assembles a great Gaelic coalition and advances through Meath. The episode follows the burning of Trim, the march towards Dublin, Raymond le Gros’s return and the debate over whether the High King missed his final opportunity to drive the Normans from Ireland.",
-      "spotifyUrl": "https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O",
+      "spotifyUrl": "https://open.spotify.com/episode/2i4pGlecWzAikn2KUIaPiJ",
       "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057",
       "youtubeUrl": "https://www.youtube.com/@IrishHistoryTales",
       "content": "<p>With the Norman colony weakened by the disasters at Thurles and Waterford, Rory O’Connor assembles a great Gaelic coalition and advances through Meath. The episode follows the burning of Trim, the march towards Dublin, Raymond le Gros’s return and the debate over whether the High King missed his final opportunity to drive the Normans from Ireland.</p><p><a href=\"https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O\" target=\"_blank\" rel=\"noopener\">Listen on Spotify</a> · <a href=\"https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057\" target=\"_blank\" rel=\"noopener\">Apple Podcasts</a> · <a href=\"https://www.youtube.com/@IrishHistoryTales\" target=\"_blank\" rel=\"noopener\">YouTube</a></p>",
       "pageUrl": "episodes/episode-16-great-gaelic-army-1174.html",
-      "imageUrl": "images/episode-placeholder.png"
+      "imageUrl": "images/episode-icons/episode-16-great-gaelic-army-1174.svg",
+      "collection": "season1",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/2i4pGlecWzAikn2KUIaPiJ"
     },
     {
       "id": "episode-15",
@@ -87,12 +369,14 @@
       "label": "Episode 15",
       "title": "The Waterford Rebellion of 1174: The Normans on the Brink of Defeat",
       "description": "After the devastating defeat at Thurles, Strongbow retreats to Waterford only to face an Ostmen rebellion that threatens to destroy the Norman position. The episode examines the conflicting accounts of Strongbow’s retreat, his possible refuge on Inis Teimle, his desperate appeal to Raymond le Gros and Rory O’Connor’s preparations for a great new offensive.",
-      "spotifyUrl": "https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O",
+      "spotifyUrl": "https://open.spotify.com/episode/6psbRGTXWeltqXc08yt6v6",
       "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057",
       "youtubeUrl": "https://www.youtube.com/@IrishHistoryTales",
       "content": "<p>After the devastating defeat at Thurles, Strongbow retreats to Waterford only to face an Ostmen rebellion that threatens to destroy the Norman position. The episode examines the conflicting accounts of Strongbow’s retreat, his possible refuge on Inis Teimle, his desperate appeal to Raymond le Gros and Rory O’Connor’s preparations for a great new offensive.</p><p><a href=\"https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O\" target=\"_blank\" rel=\"noopener\">Listen on Spotify</a> · <a href=\"https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057\" target=\"_blank\" rel=\"noopener\">Apple Podcasts</a> · <a href=\"https://www.youtube.com/@IrishHistoryTales\" target=\"_blank\" rel=\"noopener\">YouTube</a></p>",
       "pageUrl": "episodes/episode-15-waterford-rebellion-1174.html",
-      "imageUrl": "images/episode-placeholder.png"
+      "imageUrl": "images/episode-icons/episode-15-waterford-rebellion-1174.svg",
+      "collection": "season1",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/6psbRGTXWeltqXc08yt6v6"
     },
     {
       "id": "episode-14",
@@ -102,12 +386,14 @@
       "label": "Episode 14",
       "title": "The Battle of Thurles: Strongbow's Greatest Defeat in Ireland",
       "description": "Strongbow marches against Thomond without Raymond le Gros and suffers one of the greatest Norman defeats of the early conquest. The episode examines Donal Mór O’Brien, Rory O’Connor, the Ostmen of Dublin and the wider consequences of the battle in 1174.",
-      "spotifyUrl": "https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O",
+      "spotifyUrl": "https://open.spotify.com/episode/1Pc9KVAKSzIOJBwnVqgxs0",
       "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057",
       "youtubeUrl": "https://www.youtube.com/@IrishHistoryTales",
       "content": "<p>Strongbow marches against Thomond without Raymond le Gros and suffers one of the greatest Norman defeats of the early conquest. The episode examines Donal Mór O’Brien, Rory O’Connor, the Ostmen of Dublin and the wider consequences of the battle in 1174.</p><p><a href=\"https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O\" target=\"_blank\" rel=\"noopener\">Listen on Spotify</a> · <a href=\"https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057\" target=\"_blank\" rel=\"noopener\">Apple Podcasts</a> · <a href=\"https://www.youtube.com/@IrishHistoryTales\" target=\"_blank\" rel=\"noopener\">YouTube</a></p>",
       "pageUrl": "episodes/episode-14-battle-of-thurles-1174.html",
-      "imageUrl": "images/episode-placeholder.png"
+      "imageUrl": "images/episode-icons/episode-14-battle-of-thurles-1174.svg",
+      "collection": "season1",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/1Pc9KVAKSzIOJBwnVqgxs0"
     },
     {
       "id": "episode-13",
@@ -117,12 +403,14 @@
       "label": "Episode 13",
       "title": "The Norman Mutiny: Raymond Le Gros & the Naval Battle of Dungarvan",
       "description": "A dispute between Strongbow and Raymond le Gros pushes the Norman army towards mutiny. Raymond’s return restores morale before a rare medieval naval battle unfolds off Dungarvan.",
-      "spotifyUrl": "https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O",
+      "spotifyUrl": "https://open.spotify.com/episode/3qXiK6TQeFBOre1LrizBF8",
       "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057",
       "youtubeUrl": "https://www.youtube.com/@IrishHistoryTales",
       "content": "<p>A dispute between Strongbow and Raymond le Gros pushes the Norman army towards mutiny. Raymond’s return restores morale before a rare medieval naval battle unfolds off Dungarvan.</p><p><a href=\"https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O\" target=\"_blank\" rel=\"noopener\">Listen on Spotify</a> · <a href=\"https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057\" target=\"_blank\" rel=\"noopener\">Apple Podcasts</a> · <a href=\"https://www.youtube.com/@IrishHistoryTales\" target=\"_blank\" rel=\"noopener\">YouTube</a></p>",
       "pageUrl": "episodes/episode-13-norman-mutiny-dungarvan.html",
-      "imageUrl": "images/episode-placeholder.png"
+      "imageUrl": "images/episode-icons/episode-13-norman-mutiny-dungarvan.svg",
+      "collection": "season1",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/3qXiK6TQeFBOre1LrizBF8"
     },
     {
       "id": "bonus-1b",
@@ -132,12 +420,14 @@
       "label": "Bonus 1.B",
       "title": "Strongbow Before Ireland: The Early Life of Richard de Clare",
       "description": "A biography of Richard de Clare before the invasion of Ireland, exploring his family, upbringing during the Anarchy, connections to the Welsh Marches and difficult relationship with Henry II.",
-      "spotifyUrl": "https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O",
+      "spotifyUrl": "https://open.spotify.com/episode/32gNNBcbRbNXLWzJJdKBXX",
       "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057",
       "youtubeUrl": "https://www.youtube.com/@IrishHistoryTales",
       "content": "<p>A biography of Richard de Clare before the invasion of Ireland, exploring his family, upbringing during the Anarchy, connections to the Welsh Marches and difficult relationship with Henry II.</p><p><a href=\"https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O\" target=\"_blank\" rel=\"noopener\">Listen on Spotify</a> · <a href=\"https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057\" target=\"_blank\" rel=\"noopener\">Apple Podcasts</a> · <a href=\"https://www.youtube.com/@IrishHistoryTales\" target=\"_blank\" rel=\"noopener\">YouTube</a></p>",
       "pageUrl": "episodes/bonus-strongbow-before-ireland.html",
-      "imageUrl": "images/episode-placeholder.png"
+      "imageUrl": "images/episode-icons/bonus-strongbow-before-ireland.svg",
+      "collection": "season1",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/32gNNBcbRbNXLWzJJdKBXX"
     },
     {
       "id": "episode-12",
@@ -147,12 +437,14 @@
       "label": "Episode 12",
       "title": "The Gaelic Resistance: Donal Mór O’Brien, Donal Kavanagh & the Great Revolt",
       "description": "As Henry II faces rebellion across his empire, Gaelic rulers exploit Norman weakness in Ireland. Donal Mór O’Brien attacks Norman positions while Donal Kavanagh emerges as a major figure in the resistance.",
-      "spotifyUrl": "https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O",
+      "spotifyUrl": "https://open.spotify.com/episode/2IBXKTs9ybPZCwYPOY6YLq",
       "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057",
       "youtubeUrl": "https://www.youtube.com/@IrishHistoryTales",
       "content": "<p>As Henry II faces rebellion across his empire, Gaelic rulers exploit Norman weakness in Ireland. Donal Mór O’Brien attacks Norman positions while Donal Kavanagh emerges as a major figure in the resistance.</p><p><a href=\"https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O\" target=\"_blank\" rel=\"noopener\">Listen on Spotify</a> · <a href=\"https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057\" target=\"_blank\" rel=\"noopener\">Apple Podcasts</a> · <a href=\"https://www.youtube.com/@IrishHistoryTales\" target=\"_blank\" rel=\"noopener\">YouTube</a></p>",
       "pageUrl": "episodes/episode-12-gaelic-resistance-great-revolt.html",
-      "imageUrl": "images/episode-placeholder.png"
+      "imageUrl": "images/episode-icons/episode-12-gaelic-resistance-great-revolt.svg",
+      "collection": "season1",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/2IBXKTs9ybPZCwYPOY6YLq"
     },
     {
       "id": "episode-11",
@@ -162,12 +454,14 @@
       "label": "Episode 11",
       "title": "The Conquest of Meath: Hugh de Lacy & the Last Days of Tiernan O’Rourke",
       "description": "Henry II grants Meath to Hugh de Lacy, creating a powerful new Norman lordship. The episode follows castle building, rivalry with Strongbow and the disputed death of Tiernan O’Rourke at the Hill of Ward.",
-      "spotifyUrl": "https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O",
+      "spotifyUrl": "https://open.spotify.com/episode/2W5N6FPWVFBpgaeAtMxs8q",
       "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057",
       "youtubeUrl": "https://www.youtube.com/@IrishHistoryTales",
       "content": "<p>Henry II grants Meath to Hugh de Lacy, creating a powerful new Norman lordship. The episode follows castle building, rivalry with Strongbow and the disputed death of Tiernan O’Rourke at the Hill of Ward.</p><p><a href=\"https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O\" target=\"_blank\" rel=\"noopener\">Listen on Spotify</a> · <a href=\"https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057\" target=\"_blank\" rel=\"noopener\">Apple Podcasts</a> · <a href=\"https://www.youtube.com/@IrishHistoryTales\" target=\"_blank\" rel=\"noopener\">YouTube</a></p>",
       "pageUrl": "episodes/episode-11-conquest-of-meath.html",
-      "imageUrl": "images/episode-placeholder.png"
+      "imageUrl": "images/episode-icons/episode-11-conquest-of-meath.svg",
+      "collection": "season1",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/2W5N6FPWVFBpgaeAtMxs8q"
     },
     {
       "id": "episode-10",
@@ -177,12 +471,14 @@
       "label": "Episode 10",
       "title": "King Henry II in Ireland: Submissions, Reform & the Lord of Ireland",
       "description": "Henry II lands in Ireland to bring the Norman invasion under royal control. The episode covers the submissions of Irish rulers, the Synod of Cashel, Laudabiliter and the emerging Lordship of Ireland.",
-      "spotifyUrl": "https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O",
+      "spotifyUrl": "https://open.spotify.com/episode/6G2NQyZ5R6LYdYtYsODn55",
       "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057",
       "youtubeUrl": "https://www.youtube.com/@IrishHistoryTales",
       "content": "<p>Henry II lands in Ireland to bring the Norman invasion under royal control. The episode covers the submissions of Irish rulers, the Synod of Cashel, Laudabiliter and the emerging Lordship of Ireland.</p><p><a href=\"https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O\" target=\"_blank\" rel=\"noopener\">Listen on Spotify</a> · <a href=\"https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057\" target=\"_blank\" rel=\"noopener\">Apple Podcasts</a> · <a href=\"https://www.youtube.com/@IrishHistoryTales\" target=\"_blank\" rel=\"noopener\">YouTube</a></p>",
       "pageUrl": "episodes/episode-10-henry-ii-in-ireland.html",
-      "imageUrl": "images/episode-placeholder.png"
+      "imageUrl": "images/episode-icons/episode-10-henry-ii-in-ireland.svg",
+      "collection": "season1",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/6G2NQyZ5R6LYdYtYsODn55"
     },
     {
       "id": "bonus-1a",
@@ -192,12 +488,14 @@
       "label": "Bonus 1.A",
       "title": "The Song of Dermot and the Earl: Exploring the Source",
       "description": "A closer look at one of the most important narrative sources for the Norman invasion. Who produced it, what does it tell us and how should its vivid but strongly pro-Norman account be used?",
-      "spotifyUrl": "https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O",
+      "spotifyUrl": "https://open.spotify.com/episode/1EM8dhRbGNRWI5xu822hWh",
       "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057",
       "youtubeUrl": "https://www.youtube.com/@IrishHistoryTales",
       "content": "<p>A closer look at one of the most important narrative sources for the Norman invasion. Who produced it, what does it tell us and how should its vivid but strongly pro-Norman account be used?</p><p><a href=\"https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O\" target=\"_blank\" rel=\"noopener\">Listen on Spotify</a> · <a href=\"https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057\" target=\"_blank\" rel=\"noopener\">Apple Podcasts</a> · <a href=\"https://www.youtube.com/@IrishHistoryTales\" target=\"_blank\" rel=\"noopener\">YouTube</a></p>",
       "pageUrl": "episodes/bonus-song-of-dermot-and-the-earl.html",
-      "imageUrl": "images/episode-placeholder.png"
+      "imageUrl": "images/episode-icons/bonus-song-of-dermot-and-the-earl.svg",
+      "collection": "season1",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/1EM8dhRbGNRWI5xu822hWh"
     },
     {
       "id": "episode-9",
@@ -207,12 +505,14 @@
       "label": "Episode 9",
       "title": "The Invasion of Ossory: Donal Mór O’Brien & the Arrival of Henry II",
       "description": "Strongbow’s position remains fragile after the siege of Dublin. He turns south, faces resistance in Leinster and joins Donal Mór O’Brien in a campaign against Ossory as Henry II prepares to intervene.",
-      "spotifyUrl": "https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O",
+      "spotifyUrl": "https://open.spotify.com/episode/3qgkJrfUeCwC57Uw1pxW34",
       "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057",
       "youtubeUrl": "https://www.youtube.com/@IrishHistoryTales",
       "content": "<p>Strongbow’s position remains fragile after the siege of Dublin. He turns south, faces resistance in Leinster and joins Donal Mór O’Brien in a campaign against Ossory as Henry II prepares to intervene.</p><p><a href=\"https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O\" target=\"_blank\" rel=\"noopener\">Listen on Spotify</a> · <a href=\"https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057\" target=\"_blank\" rel=\"noopener\">Apple Podcasts</a> · <a href=\"https://www.youtube.com/@IrishHistoryTales\" target=\"_blank\" rel=\"noopener\">YouTube</a></p>",
       "pageUrl": "episodes/episode-09-invasion-of-ossory.html",
-      "imageUrl": "images/episode-placeholder.png"
+      "imageUrl": "images/episode-icons/episode-09-invasion-of-ossory.svg",
+      "collection": "season1",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/3qgkJrfUeCwC57Uw1pxW34"
     },
     {
       "id": "episode-8",
@@ -222,12 +522,14 @@
       "label": "Episode 8",
       "title": "The Siege of Dublin, 1171: The High King of Ireland’s Great Gaelic Siege of Norman Dublin",
       "description": "Rory O’Connor surrounds Dublin with a great Gaelic coalition while the Norman garrison runs short of food. With negotiations failing, Strongbow, Raymond le Gros and Milo de Cogan launch a desperate sortie.",
-      "spotifyUrl": "https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O",
+      "spotifyUrl": "https://open.spotify.com/episode/1U72oIxxeFnRzv6l5hFgCp",
       "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057",
       "youtubeUrl": "https://www.youtube.com/@IrishHistoryTales",
       "content": "<p>Rory O’Connor surrounds Dublin with a great Gaelic coalition while the Norman garrison runs short of food. With negotiations failing, Strongbow, Raymond le Gros and Milo de Cogan launch a desperate sortie.</p><p><a href=\"https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O\" target=\"_blank\" rel=\"noopener\">Listen on Spotify</a> · <a href=\"https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057\" target=\"_blank\" rel=\"noopener\">Apple Podcasts</a> · <a href=\"https://www.youtube.com/@IrishHistoryTales\" target=\"_blank\" rel=\"noopener\">YouTube</a></p>",
       "pageUrl": "episodes/episode-08-siege-of-dublin-1171.html",
-      "imageUrl": "images/episode-placeholder.png"
+      "imageUrl": "images/episode-icons/episode-08-siege-of-dublin-1171.svg",
+      "collection": "season1",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/1U72oIxxeFnRzv6l5hFgCp"
     },
     {
       "id": "episode-7",
@@ -237,12 +539,14 @@
       "label": "Episode 7",
       "title": "The Fight for Dublin, 1171: The Norse-Gaelic Attack on Dublin",
       "description": "After Dermot MacMurrough’s death, Strongbow claims Leinster through Aoife. Ascall Mac Torcaill returns by sea to reclaim Dublin, leading to a final struggle for the old Norse-Gaelic kingdom.",
-      "spotifyUrl": "https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O",
+      "spotifyUrl": "https://open.spotify.com/episode/7ccvRfWenoXtbaKQFCpeju",
       "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057",
       "youtubeUrl": "https://www.youtube.com/@IrishHistoryTales",
       "content": "<p>After Dermot MacMurrough’s death, Strongbow claims Leinster through Aoife. Ascall Mac Torcaill returns by sea to reclaim Dublin, leading to a final struggle for the old Norse-Gaelic kingdom.</p><p><a href=\"https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O\" target=\"_blank\" rel=\"noopener\">Listen on Spotify</a> · <a href=\"https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057\" target=\"_blank\" rel=\"noopener\">Apple Podcasts</a> · <a href=\"https://www.youtube.com/@IrishHistoryTales\" target=\"_blank\" rel=\"noopener\">YouTube</a></p>",
       "pageUrl": "episodes/episode-07-fight-for-dublin-1171.html",
-      "imageUrl": "images/episode-placeholder.png"
+      "imageUrl": "images/episode-icons/episode-07-fight-for-dublin-1171.svg",
+      "collection": "season1",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/7ccvRfWenoXtbaKQFCpeju"
     },
     {
       "id": "episode-6",
@@ -252,12 +556,14 @@
       "label": "Episode 6",
       "title": "The Death of Dermot MacMurrough: Strongbow’s Claim, King Henry II & Laudabiliter",
       "description": "Dermot MacMurrough dies at Ferns and leaves a dangerous power vacuum. Strongbow’s claim to Leinster brings him into conflict with Henry II while the episode examines the disputed papal document Laudabiliter.",
-      "spotifyUrl": "https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O",
+      "spotifyUrl": "https://open.spotify.com/episode/1Z67yvyGFcecZzj71i98SX",
       "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057",
       "youtubeUrl": "https://www.youtube.com/@IrishHistoryTales",
       "content": "<p>Dermot MacMurrough dies at Ferns and leaves a dangerous power vacuum. Strongbow’s claim to Leinster brings him into conflict with Henry II while the episode examines the disputed papal document Laudabiliter.</p><p><a href=\"https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O\" target=\"_blank\" rel=\"noopener\">Listen on Spotify</a> · <a href=\"https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057\" target=\"_blank\" rel=\"noopener\">Apple Podcasts</a> · <a href=\"https://www.youtube.com/@IrishHistoryTales\" target=\"_blank\" rel=\"noopener\">YouTube</a></p>",
       "pageUrl": "episodes/episode-06-death-of-dermot-macmurrough.html",
-      "imageUrl": "images/episode-placeholder.png"
+      "imageUrl": "images/episode-icons/episode-06-death-of-dermot-macmurrough.svg",
+      "collection": "season1",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/1Z67yvyGFcecZzj71i98SX"
     },
     {
       "id": "episode-5",
@@ -267,12 +573,14 @@
       "label": "Episode 5",
       "title": "The Norman Conquest of Leinster: The Battle of Baginbun, Sieges of Waterford & Dublin",
       "description": "The first Norman forces gain a foothold in Ireland. Raymond le Gros survives the Battle of Baginbun before Strongbow arrives to take Waterford and Dublin, transforming a mercenary expedition into a conquest.",
-      "spotifyUrl": "https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O",
+      "spotifyUrl": "https://open.spotify.com/episode/011TDeEQiENYPiyT8EK0hB",
       "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057",
       "youtubeUrl": "https://www.youtube.com/@IrishHistoryTales",
       "content": "<p>The first Norman forces gain a foothold in Ireland. Raymond le Gros survives the Battle of Baginbun before Strongbow arrives to take Waterford and Dublin, transforming a mercenary expedition into a conquest.</p><p><a href=\"https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O\" target=\"_blank\" rel=\"noopener\">Listen on Spotify</a> · <a href=\"https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057\" target=\"_blank\" rel=\"noopener\">Apple Podcasts</a> · <a href=\"https://www.youtube.com/@IrishHistoryTales\" target=\"_blank\" rel=\"noopener\">YouTube</a></p>",
       "pageUrl": "episodes/episode-05-norman-conquest-of-leinster.html",
-      "imageUrl": "images/episode-placeholder.png"
+      "imageUrl": "images/episode-icons/episode-05-norman-conquest-of-leinster.svg",
+      "collection": "season1",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/011TDeEQiENYPiyT8EK0hB"
     },
     {
       "id": "trailer",
@@ -282,12 +590,14 @@
       "label": "Series Trailer",
       "title": "Irish History Tales: Trailer",
       "description": "An introduction to the chronological podcast journey through Irish history, from the Gaelic world and Viking Ireland to the Norman invasion and the political struggles that followed.",
-      "spotifyUrl": "https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O",
+      "spotifyUrl": "https://open.spotify.com/episode/2RU8tni9kRhDpkPlLIqUUq",
       "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057",
       "youtubeUrl": "https://www.youtube.com/@IrishHistoryTales",
       "content": "<p>An introduction to the chronological podcast journey through Irish history, from the Gaelic world and Viking Ireland to the Norman invasion and the political struggles that followed.</p><p><a href=\"https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O\" target=\"_blank\" rel=\"noopener\">Listen on Spotify</a> · <a href=\"https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057\" target=\"_blank\" rel=\"noopener\">Apple Podcasts</a> · <a href=\"https://www.youtube.com/@IrishHistoryTales\" target=\"_blank\" rel=\"noopener\">YouTube</a></p>",
       "pageUrl": "episodes/trailer-irish-history-tales.html",
-      "imageUrl": "images/episode-placeholder.png"
+      "imageUrl": "images/episode-icons/trailer-irish-history-tales.svg",
+      "collection": "trailer",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/2RU8tni9kRhDpkPlLIqUUq/video"
     },
     {
       "id": "episode-4",
@@ -297,12 +607,14 @@
       "label": "Episode 4",
       "title": "Diarmait Mac Murchada, Dearbhforgaill & the Road to Norman Invasion",
       "description": "The story moves towards invasion through the rivalry between Diarmait Mac Murchada and Tiernan O’Rourke, the disputed abduction of Dearbhforgaill and Diarmait’s decision to seek Norman military support.",
-      "spotifyUrl": "https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O",
+      "spotifyUrl": "https://open.spotify.com/episode/5pKvK4CvJQPvagSY85FsoW",
       "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057",
       "youtubeUrl": "https://www.youtube.com/@IrishHistoryTales",
       "content": "<p>The story moves towards invasion through the rivalry between Diarmait Mac Murchada and Tiernan O’Rourke, the disputed abduction of Dearbhforgaill and Diarmait’s decision to seek Norman military support.</p><p><a href=\"https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O\" target=\"_blank\" rel=\"noopener\">Listen on Spotify</a> · <a href=\"https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057\" target=\"_blank\" rel=\"noopener\">Apple Podcasts</a> · <a href=\"https://www.youtube.com/@IrishHistoryTales\" target=\"_blank\" rel=\"noopener\">YouTube</a></p>",
       "pageUrl": "episodes/episode-04-road-to-norman-invasion.html",
-      "imageUrl": "images/episode-placeholder.png"
+      "imageUrl": "images/episode-icons/episode-04-road-to-norman-invasion.svg",
+      "collection": "season1",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/5pKvK4CvJQPvagSY85FsoW"
     },
     {
       "id": "episode-3",
@@ -312,12 +624,14 @@
       "label": "Episode 3",
       "title": "Gaelic Ireland: Kingdoms, Tanistry, Rivalries & High Kings",
       "description": "An exploration of how power operated in twelfth-century Gaelic Ireland, including its kingdoms, dynasties, social structure, tanistry and the contested authority of the High Kingship.",
-      "spotifyUrl": "https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O",
+      "spotifyUrl": "https://open.spotify.com/episode/0cqRrRdcO2e6ccdC9nzX97",
       "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057",
       "youtubeUrl": "https://www.youtube.com/@IrishHistoryTales",
       "content": "<p>An exploration of how power operated in twelfth-century Gaelic Ireland, including its kingdoms, dynasties, social structure, tanistry and the contested authority of the High Kingship.</p><p><a href=\"https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O\" target=\"_blank\" rel=\"noopener\">Listen on Spotify</a> · <a href=\"https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057\" target=\"_blank\" rel=\"noopener\">Apple Podcasts</a> · <a href=\"https://www.youtube.com/@IrishHistoryTales\" target=\"_blank\" rel=\"noopener\">YouTube</a></p>",
       "pageUrl": "episodes/episode-03-gaelic-ireland.html",
-      "imageUrl": "images/episode-placeholder.png"
+      "imageUrl": "images/episode-icons/episode-03-gaelic-ireland.svg",
+      "collection": "season1",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/0cqRrRdcO2e6ccdC9nzX97"
     },
     {
       "id": "episode-2",
@@ -327,12 +641,14 @@
       "label": "Episode 2",
       "title": "Viking Ireland: Dublin’s “Millennium”, the Battle of Clontarf & the Hiberno-Norse",
       "description": "The Vikings evolve from raiders into settlers, traders and city builders. The episode examines the Battle of Clontarf, Dublin’s disputed millennium and the emergence of Hiberno-Norse Ireland.",
-      "spotifyUrl": "https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O",
+      "spotifyUrl": "https://open.spotify.com/episode/7KXfiZSYULNEukyMjogTa4",
       "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057",
       "youtubeUrl": "https://www.youtube.com/@IrishHistoryTales",
       "content": "<p>The Vikings evolve from raiders into settlers, traders and city builders. The episode examines the Battle of Clontarf, Dublin’s disputed millennium and the emergence of Hiberno-Norse Ireland.</p><p><a href=\"https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O\" target=\"_blank\" rel=\"noopener\">Listen on Spotify</a> · <a href=\"https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057\" target=\"_blank\" rel=\"noopener\">Apple Podcasts</a> · <a href=\"https://www.youtube.com/@IrishHistoryTales\" target=\"_blank\" rel=\"noopener\">YouTube</a></p>",
       "pageUrl": "episodes/episode-02-viking-ireland.html",
-      "imageUrl": "images/episode-placeholder.png"
+      "imageUrl": "images/episode-icons/episode-02-viking-ireland.svg",
+      "collection": "season1",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/7KXfiZSYULNEukyMjogTa4"
     },
     {
       "id": "episode-1",
@@ -342,12 +658,14 @@
       "label": "Episode 1",
       "title": "Introduction to Irish History: The Gaelic Era & Primary Sources",
       "description": "The opening episode introduces the chronological series, the Gaelic world, early Christianity and the principal sources used to reconstruct medieval Irish history.",
-      "spotifyUrl": "https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O",
+      "spotifyUrl": "https://open.spotify.com/episode/0f0xFK4t74fOiSAcju85qL",
       "appleUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057",
       "youtubeUrl": "https://www.youtube.com/@IrishHistoryTales",
       "content": "<p>The opening episode introduces the chronological series, the Gaelic world, early Christianity and the principal sources used to reconstruct medieval Irish history.</p><p><a href=\"https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O\" target=\"_blank\" rel=\"noopener\">Listen on Spotify</a> · <a href=\"https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057\" target=\"_blank\" rel=\"noopener\">Apple Podcasts</a> · <a href=\"https://www.youtube.com/@IrishHistoryTales\" target=\"_blank\" rel=\"noopener\">YouTube</a></p>",
       "pageUrl": "episodes/episode-01-introduction-to-irish-history.html",
-      "imageUrl": "images/episode-placeholder.png"
+      "imageUrl": "images/episode-icons/episode-01-introduction-to-irish-history.svg",
+      "collection": "season1",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/0f0xFK4t74fOiSAcju85qL"
     },
     {
       "id": 3,
@@ -355,7 +673,8 @@
       "title": "Admiral William Brown: The Foxford Boy Who Built a Navy",
       "content": "<p>How did a boy from rural County Mayo end up becoming a national hero on the other side of the world?</p><p>In this video, we dive into the incredible true story of Admiral William Brown (Guillermo Brown), the 'Father of the Argentine Navy.' Born in Foxford, Ireland, in 1777, we explore his humble beginnings to his legendary status as a 'Soldier of Freedom.'</p><p><strong>What we cover in this video:</strong></p><ul><li><strong>The Early Struggle:</strong> His journey to America and the tragic loss of his father.</li><li><strong>The Escape:</strong> How he was pressed into the Royal Navy and his daring escape from the 'unescapable' French fortress of Verdun.</li><li><strong>A New Nation:</strong> Why an Irish merchant in Buenos Aires was tasked with building a fleet from scratch to fight the Spanish Empire.</li><li><strong>Tactical Genius:</strong> The legendary St. Patrick's Day victory at Martín García Island and the decisive Battle of Montevideo.</li><li><strong>The Humanitarian:</strong> His emotional return to Ireland during the Great Famine.</li></ul><p>Admiral Brown is more than just a historical figure; he is a symbol of the deep bond between Ireland and Argentina. Today, he is honored with thousands of statues, streets, and even football clubs (Club Atlético Almirante Brown) bearing his name.</p><blockquote>'I do not regret my life, I have been a soldier of freedom.'</blockquote><div class='video-container'><iframe src='https://www.youtube.com/embed/d7dnUwFON3E' frameborder='0' allowfullscreen></iframe></div>",
       "type": "news",
-      "dateISO": "2026-01-10"
+      "dateISO": "2026-01-10",
+      "collection": "news"
     },
     {
       "id": 1,
@@ -363,7 +682,8 @@
       "title": "Irish History Tales Website",
       "content": "<p>Welcome to the new home of Irish History Tales. I’ve built this dedicated space to bring together my chronological history series and the world of my novel, <em>Verses in the Sand</em>.</p><p>Recently, it’s become clear that the TikTok algorithm is making it harder for long-form educational content to reach its audience. Because of this, I am shifting to a <strong>YouTube-first focus</strong>. While I will still share the story of Ireland on TikTok, YouTube will now be the primary home for my deeper dives into the forgotten figures and unsung heroes of our past.</p><p>I would be incredibly grateful for your support—whether through a like, a comment, or by exploring my book series. On that note, I’m thrilled to announce that Book 2 is nearing completion and will be released very soon!</p>",
       "type": "news",
-      "dateISO": "2026-01-04"
+      "dateISO": "2026-01-04",
+      "collection": "news"
     },
     {
       "id": 2,
@@ -371,7 +691,8 @@
       "title": "The Pretty Dragoon",
       "content": "<p>I really enjoyed researching and developing the content for the latest edition 'The Pretty Dragoon', which was a nickname given to the Irish woman - Kit Cavanagh, an extraordinary woman who joined the British army and served undiscovered in the army for 13 years.</p><p> She had been a tavern owner in Dublin and after her beloved husband was 'pressed' into the British Army, she volunteered to join the army to find him. During her search, she even duelled and killed a fellow soldier in a dispute over a woman, and a prostitute even accused her of being the 'father' of one of her children. </p><p> For more information, watch the full video on YouTube below </p><div class='video-container'><iframe src='https://www.youtube.com/embed/xr0I8zZt5fM' frameborder='0' allowfullscreen></iframe></div>",
       "type": "news",
-      "dateISO": "2025-12-30"
+      "dateISO": "2025-12-30",
+      "collection": "news"
     }
   ]
 }
