@@ -36,3 +36,9 @@
   .dropdown a {min-height:44px;padding:11px 12px}
   .archive-tools {padding:12px}
 }
+
+.archive .episode-icon-link {display:block;border-radius:4px;margin-bottom:15px}
+.archive .episode-icon-link img {margin-bottom:0}
+.archive .episode-icon-link:hover img {filter:brightness(.94)}
+.page-title > p:not(.eyebrow) {max-width:70ch}
+.page-title > p + p {margin-top:.65rem}
