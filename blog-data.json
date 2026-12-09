@@ -1,9 +1,25 @@
 {
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-09",
   "spotifyShowUrl": "https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O",
   "appleShowUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057",
   "youtubeChannelUrl": "https://www.youtube.com/@IrishHistoryTales",
   "posts": [
+    {
+      "id": "season-2-episode-14",
+      "type": "episode",
+      "dateISO": "2026-12-09",
+      "date": "9 December 2026",
+      "label": "Episode 2.14",
+      "title": "The Munster Rebellion: The Death of Milo de Cogan",
+      "description": "The deaths of Milo de Cogan and Ralph FitzStephen in 1182 set off a rebellion in Munster. Dermot MacCarthy besieges Cork, and Raymond le Gros returns to relieve the city.",
+      "pageUrl": "episodes/season-2-episode-14.html",
+      "imageUrl": "images/episode-icons/season-2-episode-14.svg",
+      "collection": "season2",
+      "content": "<p>In 1182, Milo de Cogan and his son-in-law Ralph FitzStephen were killed near Lismore. The episode looks at how Gerald of Wales tells the story and asks what the ambush meant for the Gaelic rulers of Desmond and the Anglo-Norman settlers around Cork.</p><p>Dermot MacCarthy moved against Cork, where Robert FitzStephen came under siege. Raymond le Gros brought reinforcements from Waterford, but the revolt exposed how much Henry II’s ambitions in Munster depended on a handful of commanders and fragile local agreements.</p>",
+      "spotifyUrl": "https://open.spotify.com/episode/0hcVUv7OKfZSXsEPtp5B0J",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/0hcVUv7OKfZSXsEPtp5B0J",
+      "feedGuid": "3fa00f06-5202-4eba-b058-872400d0672e"
+    },
     {
       "id": "season-2-episode-13",
       "type": "episode",
