@@ -33,3 +33,21 @@
   .scarlet-feature .scarlet-cover {width: min(58vw, 205px); margin: 0}
   .scarlet-actions {gap: 10px 16px}
 }
+
+/* The homepage keeps its existing hero and adds a matching second slide. */
+.hero-rotator .hero-track {display: grid}
+.hero-rotator .hero-track > .hero {grid-area: 1 / 1; min-width: 0}
+.hero-rotator .hero-track > [hidden] {display: none}
+.hero-rotator.slider-ready .hero-track > .hero:not(.is-current) {visibility: hidden}
+.hero-rotator .hero-book h2 {font-size: clamp(36px, 5vw, 65px); margin: 16px 0}
+.hero-rotator .hero-book .cover-panel {display: grid; place-items: center; padding: 18px; background: #102a20}
+.hero-rotator .hero-book .hero-book-cover {width: auto; height: auto; max-width: 100%; max-height: 350px; object-fit: contain; box-shadow: 0 8px 22px #071911}
+.hero-rotator .slider-bar:not([hidden]) {display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 7px; padding: 8px; background: #e8e1d3}
+.hero-rotator button {border: 1px solid #827a66; border-radius: 3px; padding: 6px 10px; min-height: 38px; color: #173526; background: #f8f2e5; cursor: pointer; font: inherit; font-size: .88rem}
+.hero-rotator button[aria-pressed=true] {background: #173526; color: #f8f2e5}
+.hero-rotator button:focus-visible {outline: 2px solid #173526; outline-offset: 3px}
+.hero-rotator .slider-status {position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap}
+@media (max-width: 760px) {
+  .hero-rotator .hero-book .cover-panel {padding: 14px; order: -1}
+  .hero-rotator .hero-book .hero-book-cover {max-height: 225px}
+}
