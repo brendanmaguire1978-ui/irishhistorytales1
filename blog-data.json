@@ -1,9 +1,25 @@
 {
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-11",
   "spotifyShowUrl": "https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O",
   "appleShowUrl": "https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057",
   "youtubeChannelUrl": "https://www.youtube.com/@IrishHistoryTales",
   "posts": [
+    {
+      "id": "brian-boru-part-3",
+      "type": "episode",
+      "dateISO": "2026-12-11",
+      "date": "11 December 2026",
+      "label": "Brian Boru · Part 3",
+      "title": "Brian Boru & the Battle of Clontarf, 1014",
+      "description": "Brian Boru’s army wins at Clontarf in 1014, but Brian and his son Murchad are killed. The trilogy concludes with the Leinster–Dublin rebellion and the struggle over who would rule after Brian.",
+      "pageUrl": "episodes/brian-boru-part-3.html",
+      "imageUrl": "images/episode-icons/brian-boru-part-3.svg",
+      "collection": "landmarks",
+      "content": "<p>Brian Boru has reached the height of his power, but the alliance he fought to build is coming apart. Máel Mórda of Leinster and Sitriuc Silkbeard of Dublin rebel, and Dublin looks across the Irish Sea for allies. The episode revisits the legendary quarrel over a game and explores why Gaelic and Norse forces fought on both sides at Clontarf.</p><p>Brian’s army wins the battle, but Brian, his son Murchad and his grandson are killed. The episode follows the competing stories of Brian’s death, his burial at Armagh and the political aftermath. Sitriuc still holds Dublin, Máel Sechnaill returns to the high kingship, and the battle takes on a life of its own in later retellings.</p>",
+      "spotifyUrl": "https://open.spotify.com/episode/6PR3K2Em1SD8v6OidtvcH0",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/episode/6PR3K2Em1SD8v6OidtvcH0",
+      "feedGuid": "818949a9-41fe-40c0-b22e-ccf111b336ac"
+    },
     {
       "id": "season-2-episode-14",
       "type": "episode",
