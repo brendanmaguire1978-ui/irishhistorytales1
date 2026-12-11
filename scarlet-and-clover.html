@@ -1,32 +1,234 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Scarlet &amp; Clover by Darren Beaming | Irish History Tales</title><meta name="description" content="A historical novel set in Cork in 1793. Follow Sean and William in Scarlet &amp; Clover, Darren Beaming’s prequel to Verses in the Sand."><link rel="canonical" href="https://irishhistorytales.com/scarlet-and-clover.html"><meta property="og:title" content="Scarlet &amp; Clover by Darren Beaming"><meta property="og:description" content="A historical novel set in Cork in 1793. Follow Sean and William in Scarlet &amp; Clover, Darren Beaming’s prequel to Verses in the Sand."><meta property="og:image" content="https://irishhistorytales.com/images/scarlet-and-clover-cover.webp"><link rel="stylesheet" href="site.css"></head><body><a class="skip" href="#main">Skip to content</a><div class="wrap"><header class="masthead"><a class="brand" href="index.html"><img src="images/logo.png" alt=""><div><strong>Irish History Tales</strong><small>History · Podcast · Books</small></div></a><a class="listen" href="https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O">Listen on Spotify ↗</a></header><nav class="nav" aria-label="Main navigation"><a href="index.html">Home</a><details class="season-menu"><summary>Podcast <span>⌄</span></summary><div class="dropdown"><a href="blog.html">All episodes</a><a href="season1.html">Season 1</a><a href="season2.html">Season 2</a><a href="season3.html">Season 3 · Coming soon</a></div></details><a href="landmark-stories.html">Landmark Stories</a><a href="books.html">Books</a><a href="about.html">About</a></nav><main id="main">
-<section class="page-title">
-  <p class="eyebrow">Historical fiction · Cork, 1793</p>
-  <h1>Scarlet &amp; Clover</h1>
-  <p>By Darren Beaming · The prequel to <em>Verses in the Sand</em></p>
-  <p>As a prequel, <em>Scarlet &amp; Clover</em> can be read as Book One in the series. Continue with <a href="verses-in-the-sand.html"><em>Verses in the Sand</em></a>.</p>
-</section>
-<section id="books" aria-label="About Scarlet and Clover">
-  <div class="book">
-    <img src="images/scarlet-and-clover-cover.webp" alt="Scarlet &amp; Clover by Darren Beaming, book cover" width="800" height="1200" style="height:auto" decoding="async">
-    <div>
-      <p class="eyebrow">About the novel</p>
-      <h2>A battle of loyalties. A deadly search for the truth.</h2>
-      <p>Cork, 1793. Sean and William come from opposite sides of a divided Ireland. A conspiracy draws them into the same search for the truth, and each must decide where his loyalties lie.</p>
-      <p data-scarlet-retail>Amazon listing coming soon.</p>
-      <a class="btn" href="index.html#newsletter">Get book updates →</a>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KBH4TB3LM8"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-KBH4TB3LM8');
+  </script>
+
+  <meta charset="UTF-8">
+  <title>Scarlet &amp; Clover | Irish History Tales</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A historical novel set in Cork in 1793. Follow Sean and William in Scarlet &amp; Clover, Darren Beaming’s prequel to Verses in the Sand.">
+  <link rel="canonical" href="https://irishhistorytales.com/scarlet-and-clover.html">
+  <meta property="og:title" content="Scarlet &amp; Clover by Darren Beaming">
+  <meta property="og:description" content="A historical novel set in Cork in 1793. Follow Sean and William in Scarlet &amp; Clover, Darren Beaming’s prequel to Verses in the Sand.">
+  <meta property="og:image" content="https://irishhistorytales.com/images/scarlet-and-clover-cover.webp">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+
+  <style>
+    /* MATCHING CORE STYLES FROM INDEX.HTML */
+    :root {
+      --green: #024b33;
+      --green-dark: #013324;
+      --cream: #f5efe2;
+      --cream-light: #faf6ee;
+      --accent: #cbb68a;
+      --text-main: #f7f3e7;
+      --text-dark: #1c1c1c;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--green-dark);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    .page-wrapper { min-height: 100vh; display: flex; flex-direction: column; }
+
+    /* HEADER / NAV */
+    header.minimal-nav {
+      padding: 1.5rem;
+      background: var(--green-dark);
+      border-bottom: 1px solid rgba(203,182,138,0.3);
+    }
+
+    .nav-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .back-link { font-weight: 500; color: var(--accent); transition: opacity 0.2s; }
+    .back-link:hover { opacity: 0.8; }
+
+    /* BOOK HERO SECTION */
+    .book-hero {
+      padding: 4rem 1.5rem;
+      background: radial-gradient(circle at top right, #066c48 0, var(--green-dark) 60%);
+    }
+
+    .book-hero-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .featured-cover img {
+      width: 100%;
+      max-width: 400px;
+      border-radius: 1rem;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+      border: 1px solid rgba(203,182,138,0.2);
+    }
+
+    .book-info h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      line-height: 1.2;
+    }
+
+    .book-tagline {
+      font-size: 1.2rem;
+      color: var(--accent);
+      margin-bottom: 1.5rem;
+      font-style: italic;
+    }
+    .book-description { margin-bottom: 2rem; font-size: 1.1rem; opacity: 0.9; }
+    .book-description p { margin-bottom: 1rem; }
+
+    /* PURCHASE BUTTONS */
+    .purchase-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.8rem 1.2rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      transition: 0.2s;
+      text-align: center;
+      border: 1px solid transparent;
+    }
+
+    .btn-amazon {
+      background: var(--cream);
+      color: var(--green-dark);
+    }
+
+    .btn-amazon:hover { 
+      background: #fff; 
+      transform: translateY(-2px); 
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    /* REVIEWS SECTION */
+    .section { padding: 4rem 1.5rem; background: rgba(0,0,0,0.15); }
+    .section-inner { max-width: 1100px; margin: 0 auto; }
+    .section-heading { 
+      font-family: 'Playfair Display', serif; 
+      font-size: 2.5rem; 
+      margin-bottom: 3rem; 
+      text-align: center; 
+      color: var(--accent);
+    }
+
+    .story-details { max-width: 720px; margin-inline: auto; }
+    .story-details p, .story-details ol { margin-bottom: 1.1rem; }
+    .story-details ol { padding-left: 1.5rem; }
+    .story-details h3 { margin-top: 1.75rem; margin-bottom: .65rem; }
+    .story-details a, .reading-order a { text-decoration: underline; text-underline-offset: .15em; }
+    .reading-order { margin: 1rem 0 0; }
+    .purchase-heading { font-size: .9rem; margin-bottom: .75rem; color: var(--accent); letter-spacing: .1em; text-transform: uppercase; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+    footer { 
+      padding: 3rem 1.5rem; 
+      background: #011a12; 
+      border-top: 1px solid rgba(203,182,138,0.2); 
+      text-align: center; 
+      font-size: 0.9rem; 
+      opacity: 0.8;
+    }
+
+    @media (max-width: 800px) {
+      .book-hero-inner { grid-template-columns: 1fr; text-align: center; }
+      .featured-cover { order: -1; }
+      .featured-cover img { max-width: 260px; }
+      .book-info h1 { font-size: 2.2rem; }
+      .purchase-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="page-wrapper">
+  <header class="minimal-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="back-link">← Back to Home</a>
+      <a href="books.html" class="back-link">All books</a>
     </div>
-  </div>
-</section>
-<div class="article-body">
-  <h2>Behind the story</h2>
-  <p>War with revolutionary France has deepened suspicions in Cork. Sean grows up with the divisions that shape Irish life; William is drawn into the world of the British Army. When their stories converge, private loyalties collide with forces neither of them can control.</p>
-  <p>From Elizabeth Fort to the mills at Ballincollig, the novel draws on the landscape of late eighteenth-century Cork. Historical notes at the end of the book explain where the fiction departs from the record.</p>
-  <h2>Read the story in order</h2>
-  <ol>
-    <li><strong>Scarlet &amp; Clover</strong> · Start here, in Cork in 1793.</li>
-    <li><a href="verses-in-the-sand.html"><em>Verses in the Sand</em></a> · Continue with Sean and William and a shipwreck in the Indian Ocean.</li>
-  </ol>
-  <p><a href="books.html">← All books</a></p>
+  </header>
+
+  <main id="main">
+    <section class="book-hero" aria-labelledby="book-title">
+      <div class="book-hero-inner">
+        <div class="featured-cover">
+          <img src="images/scarlet-and-clover-cover.webp" alt="Scarlet &amp; Clover by Darren Beaming, book cover" width="800" height="1200" style="height:auto" decoding="async">
+        </div>
+        <div class="book-info">
+          <h1 id="book-title">Scarlet &amp; Clover</h1>
+          <p class="book-tagline">By Darren Beaming · Cork, 1793</p>
+          <div class="book-description">
+            <p><strong>A battle of loyalties. A deadly search for the truth.</strong></p>
+            <p>War with revolutionary France has put Cork on edge. When a conspiracy draws Sean and William together, two men on opposite sides of the city’s divisions have to decide who they can trust.</p>
+          </div>
+          <h2 class="purchase-heading" id="amazon-editions">Find it on Amazon</h2>
+          <div class="purchase-grid" data-scarlet-retail>
+            <a href="https://www.amazon.ie/dp/B0HVP9RG3N" class="btn btn-amazon">Amazon Ireland · Paperback</a>
+            <a href="https://www.amazon.co.uk/dp/B0HVP9RG3N" class="btn btn-amazon">Amazon UK · Paperback</a>
+            <a href="https://www.amazon.co.uk/dp/B0HTWQK6GT/ref=tmm_kin_swatch_0" class="btn btn-amazon">Amazon UK · Kindle</a>
+          </div>
+          <p class="reading-order">Start the series here: <em>Scarlet &amp; Clover</em> is a prequel that can be read as Book One. Continue with <a href="verses-in-the-sand.html"><em>Verses in the Sand</em></a>.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="behind-the-story">
+      <div class="section-inner story-details">
+        <h2 class="section-heading" id="behind-the-story">Behind the story</h2>
+        <p>Sean grows up with the divisions that shape Irish life; William is drawn into the world of the British Army. When their stories converge, private loyalties collide with forces neither of them can control.</p>
+        <p>From Elizabeth Fort to the mills at Ballincollig, the novel draws on the landscape of late eighteenth-century Cork. Historical notes at the end of the book explain where the fiction departs from the record.</p>
+        <p><a href="index.html#newsletter">Get book updates</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="section-inner">
+      <p>© <span id="year"></span> Darren Beaming. All Rights Reserved.</p>
+    </div>
+  </footer>
 </div>
-</main></div><footer><div class="wrap"><span>© 2026 Irish History Tales · Darren Beaming</span><span><a href="https://open.spotify.com/show/7J7njlcW1PNsKlRNEVgS5O">Spotify</a> · <a href="https://podcasts.apple.com/ie/podcast/irish-history-tales-a-chronological-history-of/id1895860057">Apple Podcasts</a> · <a href="https://www.youtube.com/@IrishHistoryTales">YouTube</a></span></div></footer><script>document.addEventListener("click",e=>{document.querySelectorAll("details[open]").forEach(d=>{if(!d.contains(e.target))d.open=false})});document.addEventListener("keydown",e=>{if(e.key==="Escape")document.querySelectorAll("details[open]").forEach(d=>{d.open=false;d.querySelector("summary").focus()})});</script></body></html>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
